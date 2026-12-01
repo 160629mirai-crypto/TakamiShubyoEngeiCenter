@@ -1139,6 +1139,20 @@ img {
   transform: translateY(-2px);
 }
 
+.auth-btn--shop {
+  background-color: #145924;
+  color: #fff;
+  padding: 1rem 3.8rem;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 12px rgba(20, 89, 36, 0.2);
+}
+
+.auth-btn--shop:hover {
+  background-color: #0d3e18;
+  transform: translateY(-2px);
+}
+
 /* ===================================
    ログインページ
    =================================== */
@@ -2330,6 +2344,39 @@ img {
 }
 
 /* ===================================
+   ログイン完了・新規登録完了ページ
+   =================================== */
+.auth-complete {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 5rem 1rem 7rem;
+  text-align: center;
+}
+
+.auth-complete__messages {
+  margin-bottom: 5rem;
+}
+
+.auth-complete__text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+}
+
+.auth-complete__text--spaced {
+  margin-top: 2.8rem;
+}
+
+.auth-complete__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* ===================================
    駅ルートページ
    =================================== */
 .route-main {
@@ -2953,6 +3000,23 @@ img {
 
   .thanks-email {
     font-size: 2rem;
+  }
+
+  .auth-complete {
+    padding: 3.6rem 0.5rem 5rem;
+  }
+
+  .auth-complete__text {
+    font-size: 2rem;
+  }
+
+  .auth-complete__text--spaced {
+    margin-top: 2rem;
+  }
+
+  .auth-btn--shop {
+    padding: 0.9rem 3rem;
+    font-size: 1.5rem;
   }
 
   .start-btn {
