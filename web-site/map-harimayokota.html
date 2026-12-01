@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>播磨横田駅からのルート | 地図 | タカミ種苗園芸センター</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-auth">
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">タカミ種苗園芸センター</a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="vegetable01.html">野菜</a></li>
+          <li><a href="flower01.html">お花</a></li>
+          <li><a href="contact.html">お問い合せ</a></li>
+        </ul>
+        <a href="onlineshop.html" class="header__btn">オンラインショップ</a>
+      </nav>
+      <button class="header__hamburger" id="js-hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== モバイルメニュー ========== -->
+  <div class="mobile-menu" id="js-mobile-menu">
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="vegetable01.html">野菜</a></li>
+        <li><a href="flower01.html">お花</a></li>
+        <li><a href="contact.html">お問い合せ</a></li>
+        <li><a href="onlineshop.html" class="mobile-menu__btn">オンラインショップ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ========== メイン ========== -->
+  <main class="route-main">
+    <div class="route-container">
+      <div class="map-header">
+        <h1 class="map-header__title">地図</h1>
+      </div>
+
+      <hr class="map-divider">
+
+      <!-- ルートタイトル -->
+      <div class="route-title-section">
+        <div class="route-title-section__ruby-row">
+          <span class="route-title-section__ruby">ハリマヨコタエキ</span>
+          <span class="route-title-section__ruby">タカミシュビョウエンゲイセンター</span>
+        </div>
+        <h2 class="route-title-section__title">
+          <span class="route-title-section__station-name">播磨横田駅（北条線）</span>からタカミ種苗園芸センターまでの<br>
+          徒歩・自転車ルート
+        </h2>
+      </div>
+
+      <hr class="map-divider">
+
+      <!-- ルート地図画像 -->
+      <div class="route-map-wrap">
+        <img src="images/route-map-harimayokota.png" alt="播磨横田駅からタカミ種苗園芸センターまでのルート地図" class="route-map-img">
+      </div>
+
+      <hr class="map-divider">
+
+      <!-- スタート＆ゴール地点 -->
+      <div class="route-points">
+        <div class="route-point-item">
+          <span class="route-point-badge route-point-badge--start">S</span>
+          <div class="route-point-item__text-wrap">
+            <p class="route-point-item__ruby">ハリマヨコタエキ</p>
+            <p class="route-point-item__name">播磨横田駅（北条線）</p>
+          </div>
+        </div>
+
+        <div class="route-point-item">
+          <span class="route-point-badge route-point-badge--goal">G</span>
+          <div class="route-point-item__text-wrap">
+            <p class="route-point-item__ruby">タカミシュビョウエンゲイセンター</p>
+            <p class="route-point-item__name">タカミ種苗園芸センター</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="map-divider">
+
+      <!-- ルート情報表 -->
+      <div class="route-info-box">
+        <div class="route-info-row">
+          <span class="route-info-row__label">総距離</span>
+          <span class="route-info-row__value">3.3Km</span>
+        </div>
+        <div class="route-info-row">
+          <span class="route-info-row__label">所要時間</span>
+          <span class="route-info-row__value">50分（徒歩）</span>
+        </div>
+      </div>
+
+      <div class="route-back-wrap">
+        <a href="map.html" class="auth-btn auth-btn--back">戻る</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer footer--product">
+    <div class="footer__inner">
+      <p class="footer__copyright">&copy;TAKAMI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | タカミ種苗園芸センター</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-product">
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">タカミ種苗園芸センター</a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="vegetable01.html">野菜</a></li>
+          <li><a href="flower01.html">お花</a></li>
+          <li><a href="contact.html">お問い合せ</a></li>
+        </ul>
+        <a href="onlineshop.html" class="header__btn">オンラインショップ</a>
+      </nav>
+      <button class="header__hamburger" id="js-hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== モバイルメニュー ========== -->
+  <div class="mobile-menu" id="js-mobile-menu">
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="vegetable01.html">野菜</a></li>
+        <li><a href="flower01.html">お花</a></li>
+        <li><a href="contact.html">お問い合せ</a></li>
+        <li><a href="onlineshop.html" class="mobile-menu__btn">オンラインショップ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ========== メイン ========== -->
+  <main class="contact-main">
+    <div class="contact-container">
+      <!-- お問い合わせタイトル -->
+      <div class="contact-header">
+        <h1 class="contact-header__title">お問い合わせ</h1>
+        <p class="contact-header__sub">サービス</p>
+      </div>
+
+      <!-- カテゴリピルボタン -->
+      <div class="contact-tags">
+        <button type="button" class="contact-tag-btn">ログインについて</button>
+        <button type="button" class="contact-tag-btn">配送について</button>
+        <button type="button" class="contact-tag-btn">トラブルについて</button>
+      </div>
+
+      <!-- お問い合わせフォーム -->
+      <form class="contact-form" action="#" method="post">
+        <div class="contact-form__group">
+          <label for="subject" class="contact-form__label">お問い合わせた件名</label>
+          <input type="text" id="subject" name="subject" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="name" class="contact-form__label">お名前</label>
+          <input type="text" id="name" name="name" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="email" class="contact-form__label">メールアドレス</label>
+          <input type="email" id="email" name="email" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="order_number" class="contact-form__label">ご注文番号</label>
+          <input type="text" id="order_number" name="order_number" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="postal_code" class="contact-form__label">郵便番号</label>
+          <input type="text" id="postal_code" name="postal_code" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="tel" class="contact-form__label">電話番号（ハイフンなし）</label>
+          <input type="tel" id="tel" name="tel" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="address1" class="contact-form__label">住所1（都道府県 市区町村）</label>
+          <input type="text" id="address1" name="address1" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="address2" class="contact-form__label">住所2（丁目 番地 マンション・建物名 部屋番号）</label>
+          <input type="text" id="address2" name="address2" class="contact-form__input">
+        </div>
+
+        <div class="contact-form__group">
+          <label for="message" class="contact-form__label">お問い合わせ内容</label>
+          <textarea id="message" name="message" class="contact-form__textarea" rows="8"></textarea>
+        </div>
+
+        <div class="contact-form__submit-wrap">
+          <button type="submit" class="contact-form__submit-btn">送信する</button>
+        </div>
+      </form>
+
+      <!-- topに戻るリンク -->
+      <div class="contact-back-top">
+        <a href="index.html#top" class="contact-back-top__link">topに戻る</a>
+        <p class="contact-back-top__sub">サービス</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer footer--product">
+    <div class="footer__inner">
+      <p class="footer__copyright">&copy;TAKAMI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

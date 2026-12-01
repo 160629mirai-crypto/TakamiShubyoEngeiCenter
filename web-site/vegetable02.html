@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>野菜類 | タカミ種苗園芸センター</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-product">
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">タカミ種苗園芸センター</a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="vegetable01.html">野菜</a></li>
+          <li><a href="flower01.html">お花</a></li>
+          <li><a href="contact.html">お問い合せ</a></li>
+        </ul>
+        <a href="onlineshop.html" class="header__btn">オンラインショップ</a>
+      </nav>
+      <button class="header__hamburger" id="js-hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== モバイルメニュー ========== -->
+  <div class="mobile-menu" id="js-mobile-menu">
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="vegetable01.html">野菜</a></li>
+        <li><a href="flower01.html">お花</a></li>
+        <li><a href="contact.html">お問い合せ</a></li>
+        <li><a href="onlineshop.html" class="mobile-menu__btn">オンラインショップ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ========== メイン ========== -->
+  <main>
+    <!-- ページタイトル -->
+    <section class="product-header">
+      <div class="product-header__inner">
+        <img src="images/icon-vegetable.png" alt="野菜イラスト" class="product-header__icon">
+        <h1 class="product-header__title">野菜類</h1>
+      </div>
+      <hr class="product-header__line">
+    </section>
+
+    <!-- 商品一覧 -->
+    <section class="product-grid">
+      <div class="product-grid__inner">
+        <!-- 商品1: キュウリ VR夏すずみ -->
+        <div class="product-card">
+          <div class="product-card__image">
+            <img src="images/veg-cucumber.png" alt="キュウリ VR夏すずみ">
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__titles">
+              <p class="product-card__category">■ キュウリ</p>
+              <p class="product-card__name">VR夏すずみ</p>
+            </div>
+            <p class="product-card__price">各 <span>638</span>円</p>
+          </div>
+          <a href="cart.html" class="product-card__cart-btn">カートに入れる</a>
+        </div>
+
+        <!-- 商品2: ミズナ 京みぞれ -->
+        <div class="product-card">
+          <div class="product-card__image">
+            <img src="images/veg-mizuna.png" alt="ミズナ 京みぞれ">
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__titles">
+              <p class="product-card__category">■ ミズナ</p>
+              <p class="product-card__name">京みぞれ</p>
+            </div>
+            <p class="product-card__price">各 <span>352</span>円</p>
+          </div>
+          <a href="cart.html" class="product-card__cart-btn">カートに入れる</a>
+        </div>
+
+        <!-- 商品3: ハクサイ きらぼし65SP -->
+        <div class="product-card">
+          <div class="product-card__image">
+            <img src="images/veg-hakusai.png" alt="ハクサイ きらぼし65SP">
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__titles">
+              <p class="product-card__category">■ ハクサイ</p>
+              <p class="product-card__name">きらぼし65SP</p>
+            </div>
+            <p class="product-card__price">各 <span>638</span>円</p>
+          </div>
+          <a href="cart.html" class="product-card__cart-btn">カートに入れる</a>
+        </div>
+
+        <!-- 商品4: つるなしインゲン 恋みどり -->
+        <div class="product-card">
+          <div class="product-card__image">
+            <img src="images/veg-ingen.png" alt="つるなしインゲン 恋みどり">
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__titles">
+              <p class="product-card__category">■ つるなしインゲン</p>
+              <p class="product-card__name">恋みどり</p>
+            </div>
+            <p class="product-card__price">各 <span>352</span>円</p>
+          </div>
+          <a href="cart.html" class="product-card__cart-btn">カートに入れる</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ページナビゲーション -->
+    <div class="product-nav">
+      <a href="vegetable01.html" class="product-nav__btn product-nav__btn--prev">前へ</a>
+    </div>
+
+    <!-- 閉じるボタン -->
+    <div class="product-close">
+      <a href="index.html#top" class="product-close__btn">閉じる✕</a>
+    </div>
+  </main>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer footer--product">
+    <div class="footer__inner">
+      <p class="footer__copyright">&copy;TAKAMI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
