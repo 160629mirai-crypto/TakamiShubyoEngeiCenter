@@ -333,6 +333,10 @@ img {
   margin: 0 auto 3rem;
 }
 
+.footer__logo img {
+  margin: 0 auto;
+}
+
 .footer__copyright {
   font-size: 1.2rem;
   color: #555;
@@ -1248,6 +1252,10 @@ img {
 
 .auth-bottom-banner__illustration {
   max-width: 100%;
+  margin: 0 auto;
+}
+
+.auth-bottom-banner__illustration img {
   margin: 0 auto;
 }
 
