@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新規会員登録 | タカミ種苗園芸センター</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-auth">
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">タカミ種苗園芸センター</a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="vegetable01.html">野菜</a></li>
+          <li><a href="flower01.html">お花</a></li>
+          <li><a href="contact.html">お問い合せ</a></li>
+        </ul>
+        <a href="onlineshop.html" class="header__btn">オンラインショップ</a>
+      </nav>
+      <button class="header__hamburger" id="js-hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== モバイルメニュー ========== -->
+  <div class="mobile-menu" id="js-mobile-menu">
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="vegetable01.html">野菜</a></li>
+        <li><a href="flower01.html">お花</a></li>
+        <li><a href="contact.html">お問い合せ</a></li>
+        <li><a href="onlineshop.html" class="mobile-menu__btn">オンラインショップ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ========== メイン ========== -->
+  <main class="new-user-main">
+    <div class="new-user-container">
+      <div class="new-user-header">
+        <h1 class="new-user-header__title">新規会員登録</h1>
+        <div class="new-user-header__desc">
+          <p>無料会員登録をすると、次回のお買い物の際に使えるポイントの付与や<br class="pc-only">住所入力を省略できて大変便利です。</p>
+          <p>また、メルマガ会員には送料無料クーポンなどお得な情報をお届けいたします。</p>
+        </div>
+      </div>
+
+      <div class="new-user-detail-link-wrap">
+        <a href="#" class="new-user-detail-link">詳しく　<span>こちら ➔</span></a>
+      </div>
+
+      <hr class="new-user-divider">
+
+      <form class="new-user-form" action="#" method="post">
+        <div class="new-user-form__group">
+          <input type="text" id="last-name" name="last_name" class="new-user-form__input" placeholder="姓" required>
+        </div>
+
+        <div class="new-user-form__group">
+          <input type="text" id="first-name" name="first_name" class="new-user-form__input" placeholder="名" required>
+        </div>
+
+        <div class="new-user-form__group">
+          <input type="email" id="email" name="email" class="new-user-form__input" placeholder="メール" required>
+        </div>
+
+        <div class="new-user-form__group">
+          <input type="password" id="password" name="password" class="new-user-form__input" placeholder="パスワード" required>
+        </div>
+
+        <!-- キャリアメール注意ボックス -->
+        <div class="new-user-carrier-notice">
+          <p class="new-user-carrier-notice__title">一部の携帯キャリアメールアドレス</p>
+          <p class="new-user-carrier-notice__examples">（@docomo.ne.jp、@ezweb.ne.jp、@softbank.ne.jp など）</p>
+          <p class="new-user-carrier-notice__text">
+            において、当社からのメールが正常に届かない事例が確認されております。<br>
+            誠に恐れ入りますが、Gmailなどの携帯キャリア以外のメールアドレスのご登録をお願い申し上げます。
+          </p>
+        </div>
+
+        <div class="new-user-form__submit-wrap">
+          <button type="submit" class="auth-btn auth-btn--black">作成する</button>
+        </div>
+
+        <p class="new-user-terms-notice">
+          アカウントを作成することにより、利用規約および<br class="sp-only">プライバシーポリシーに同意したものとみなされます。
+        </p>
+
+        <div class="new-user-back-wrap">
+          <a href="loggin.html" class="auth-btn auth-btn--back">戻る</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer footer--product">
+    <div class="footer__inner">
+      <p class="footer__copyright">&copy;TAKAMI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

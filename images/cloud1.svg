@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <defs>
+    <filter id="cloud-shadow1" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#3b99d8" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#cloud-shadow1)" fill="#FFFFFF" opacity="0.95">
+    <rect x="30" y="60" width="180" height="40" rx="20" ry="20"/>
+    <circle cx="75" cy="60" r="32"/>
+    <circle cx="120" cy="46" r="38"/>
+    <circle cx="165" cy="58" r="28"/>
+  </g>
+</svg>

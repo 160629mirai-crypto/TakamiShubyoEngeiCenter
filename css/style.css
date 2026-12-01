@@ -1,0 +1,2967 @@
+/* ===================================
+   リセット & ベース
+   =================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  /* 1rem = 10px */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: #333;
+  background-color: #87D9FF;
+  /* 水色の背景 */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.sp-only {
+  display: none;
+}
+
+/* ===================================
+   ヘッダー
+   =================================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.2rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2E8B57;
+  white-space: nowrap;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header__nav-list a {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.header__nav-list a:hover {
+  color: #2E8B57;
+}
+
+.header__btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #2E8B57;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.header__btn:hover {
+  background-color: #256d47;
+}
+
+/* ハンバーガーメニュー */
+.header__hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.header__hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: #333;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.header__hamburger.is-active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.header__hamburger.is-active span:nth-child(2) {
+  opacity: 0;
+}
+
+.header__hamburger.is-active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* モバイルメニュー */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(255, 255, 255, 0.97);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-menu.is-open {
+  display: flex;
+}
+
+.mobile-menu__nav ul {
+  text-align: center;
+}
+
+.mobile-menu__nav li {
+  margin-bottom: 2.4rem;
+}
+
+.mobile-menu__nav a {
+  font-size: 2rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.mobile-menu__btn {
+  display: inline-block;
+  padding: 1rem 3rem;
+  background-color: #2E8B57;
+  color: #fff !important;
+  border-radius: 6px;
+  font-size: 1.8rem;
+}
+
+/* ===================================
+   ヒーローセクション
+   =================================== */
+.hero {
+  margin-top: 56px;
+  /* ヘッダー分 */
+}
+
+.hero__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #cde6d0;
+}
+
+.hero__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===================================
+   店舗紹介セクション
+   =================================== */
+.about {
+  background-color: #fff;
+  margin: 0 auto;
+  max-width: 640px;
+}
+
+.about__inner {
+  padding: 4rem 2.4rem 5rem;
+  text-align: center;
+}
+
+.about__sub {
+  font-size: 1.4rem;
+  color: #555;
+  margin-bottom: 1.2rem;
+}
+
+.about__ruby {
+  font-size: 1.2rem;
+  color: #666;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+}
+
+.about__title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 3rem;
+  letter-spacing: 0.04em;
+}
+
+.about__text {
+  text-align: left;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.about__text p {
+  font-size: 1.5rem;
+  line-height: 2;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+.about__text p:last-child {
+  margin-bottom: 0;
+}
+
+/* ===================================
+   リンクボタンセクション
+   =================================== */
+.links {
+  padding: 4rem 2rem;
+}
+
+.links__inner {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.links__btn {
+  display: block;
+  padding: 1.8rem 2rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  letter-spacing: 0.04em;
+}
+
+.links__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* オンラインショップページ - 黄緑 */
+.links__btn--shop {
+  background-color: #adfa98;
+  color: #000;
+}
+
+/* 地図ページ - 薄紫 */
+.links__btn--map {
+  background-color: #eccaff;
+  color: #000;
+}
+
+/* SNS - コーラルピンク */
+.links__btn--sns {
+  background-color: #fa9898;
+  color: #000;
+}
+
+/* お問い合わせ - ペールイエロー */
+.links__btn--contact {
+  background-color: #e8fa98;
+  color: #000;
+}
+
+/* ===================================
+   フッター
+   =================================== */
+.footer {
+  padding: 4rem 2rem 2rem;
+  text-align: center;
+  background-color: #87D9FF;
+}
+
+.footer__inner {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.footer__logo {
+  max-width: 100%;
+  margin: 0 auto 3rem;
+}
+
+.footer__copyright {
+  font-size: 1.2rem;
+  color: #555;
+  text-align: right;
+  padding-right: 1rem;
+}
+
+/* ===================================
+   SNSページ - ヒーロー
+   =================================== */
+.sns-hero {
+  margin-top: 56px;
+  padding: 6rem 2rem 2rem;
+}
+
+.sns-hero__inner {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sns-hero__title-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 2.4rem;
+}
+
+.sns-hero__icon {
+  width: 160px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.sns-hero__title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #333;
+  white-space: nowrap;
+}
+
+.sns-hero__desc {
+  margin-bottom: 2.4rem;
+}
+
+.sns-hero__desc p {
+  font-size: 1.5rem;
+  color: #333;
+  line-height: 2;
+}
+
+.sns-hero__cta {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+/* ===================================
+   SNSページ - QRコード
+   =================================== */
+.sns-qr {
+  padding: 2rem 2rem 0;
+}
+
+.sns-qr__inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.sns-qr__box {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 4rem 3rem;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sns-qr__card {
+  width: 200px;
+  border-radius: 12px;
+  overflow: visible;
+  position: relative;
+  padding-top: 1.6rem;
+}
+
+/* クリップ部分 */
+.sns-qr__card-clip {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 20px;
+  background-color: #d4bde6;
+  border-radius: 4px 4px 0 0;
+  z-index: 2;
+}
+
+.sns-qr__card-clip--green {
+  background-color: #8bc78b;
+}
+
+.sns-qr__card-body {
+  background-color: rgba(200, 200, 220, 0.3);
+  border-radius: 12px;
+  padding: 2.4rem 1.6rem 1.6rem;
+  text-align: center;
+}
+
+.sns-qr__card--x .sns-qr__card-body {
+  background-color: rgba(180, 220, 180, 0.3);
+}
+
+.sns-qr__code {
+  width: 100%;
+  max-width: 160px;
+  margin: 0 auto 1.2rem;
+  border-radius: 4px;
+}
+
+.sns-qr__label {
+  font-size: 1.4rem;
+  font-weight: 500;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.sns-qr__label--instagram {
+  background-color: rgba(200, 190, 220, 0.5);
+  color: #666;
+}
+
+.sns-qr__label--x {
+  background-color: rgba(160, 200, 160, 0.5);
+  color: #444;
+}
+
+/* TOPボタン */
+.sns-top-btn {
+  text-align: center;
+  padding: 3rem 2rem 2rem;
+}
+
+.sns-top-btn__link {
+  display: inline-block;
+  padding: 0.8rem 2.8rem;
+  background-color: #a0a0d0;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 500;
+  border-radius: 20px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.sns-top-btn__link:hover {
+  background-color: #8888bb;
+  transform: translateY(-1px);
+}
+
+/* ===================================
+   商品ページ共通
+   =================================== */
+.page-product {
+  background-color: #f5faf3;
+}
+
+.page-flower {
+  background-color: #fff7f8;
+}
+
+.page-product .header {
+  background-color: #fcf8dc;
+  box-shadow: none;
+}
+
+/* ページタイトル */
+.product-header {
+  margin-top: 56px;
+  padding: 3rem 2rem 0;
+}
+
+.product-header__inner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.product-header__icon {
+  width: 90px;
+  height: auto;
+}
+
+.product-header__title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+}
+
+.product-header__line {
+  max-width: 800px;
+  margin: 1.6rem auto 0;
+  border: none;
+  border-top: 1px solid #222;
+}
+
+/* 商品グリッド */
+.product-grid {
+  padding: 4rem 2rem 3rem;
+}
+
+.product-grid__inner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem 4rem;
+}
+
+/* 商品カード */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-card__image {
+  width: 100%;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.product-card__image img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.product-card__info {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
+.product-card__titles {
+  text-align: left;
+  margin-bottom: 0.6rem;
+}
+
+.product-card__category {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.4rem;
+}
+
+.product-card__name {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.product-card__price {
+  font-size: 1.5rem;
+  color: #111;
+  text-align: right;
+  padding-right: 1rem;
+  white-space: nowrap;
+}
+
+.product-card__price span {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-left: 0.4rem;
+}
+
+.product-card__cart-btn {
+  display: inline-block;
+  padding: 1rem 3.6rem;
+  background-color: #f08383;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  transition: background-color 0.3s, transform 0.2s;
+  letter-spacing: 0.05em;
+}
+
+.product-card__cart-btn:hover {
+  background-color: #e26e6e;
+  transform: translateY(-2px);
+}
+
+/* ページナビゲーション */
+.product-nav {
+  text-align: center;
+  padding: 3rem 2rem 2rem;
+}
+
+.product-nav__btn {
+  display: inline-block;
+  padding: 0.9rem 3.6rem;
+  background-color: #f19595;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.product-nav__btn:hover {
+  background-color: #e27d7d;
+  transform: translateY(-2px);
+}
+
+/* 閉じるボタン */
+.product-close {
+  text-align: center;
+  padding: 2rem 2rem 6rem;
+}
+
+.product-close__btn {
+  display: inline-block;
+  padding: 0.9rem 3.6rem;
+  background-color: #ed6c6c;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.product-close__btn:hover {
+  background-color: #dc5555;
+  transform: translateY(-2px);
+}
+
+/* 商品ページ用フッター */
+.footer--product {
+  background-color: #fcf8dc;
+  padding: 1.6rem 2rem;
+}
+
+.footer--product .footer__copyright {
+  text-align: right;
+  color: #111;
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+/* ===================================
+   カートページ
+   =================================== */
+.cart-main {
+  margin-top: 56px;
+  padding: 4rem 2rem 6rem;
+}
+
+.cart-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.cart-header-bar {
+  background-color: #bce5f8;
+  padding: 1.2rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.cart-header-bar__title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-header-bar__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+.cart-notice-list {
+  list-style: disc;
+  padding-left: 2rem;
+  margin-bottom: 3rem;
+}
+
+.cart-notice-list li {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #111;
+  line-height: 1.8;
+}
+
+.cart-item {
+  margin: 0 auto 3rem;
+}
+
+.cart-item__image-box {
+  background-color: #fff;
+  border: 1px solid #eee;
+  max-width: 380px;
+  height: 220px;
+  margin: 0 auto 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.6rem;
+}
+
+.cart-item__image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.cart-item__info {
+  max-width: 380px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.cart-item__category {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.2rem;
+}
+
+.cart-item__name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-price-box {
+  background-color: #fff;
+  border: 1px solid #eee;
+  max-width: 480px;
+  margin: 0 auto 3.6rem;
+  padding: 2rem 2.4rem;
+}
+
+.cart-price-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
+}
+
+.cart-price-row--shipping {
+  justify-content: space-between;
+}
+
+.cart-price-row__label {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.1em;
+}
+
+.cart-price-row__amount {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-price-row__amount small {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-left: 0.2rem;
+}
+
+.cart-price-row__amount--red {
+  color: #e53935;
+}
+
+.cart-price-divider {
+  height: 4px;
+  background-color: #111;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.cart-caution-box {
+  background-color: #fff;
+  border: 1px solid #eee;
+  padding: 2.4rem 2rem;
+  margin-bottom: 4rem;
+}
+
+.cart-caution-box__title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1.2rem;
+}
+
+.cart-caution-box__list {
+  list-style: disc;
+  padding-left: 2rem;
+}
+
+.cart-caution-box__list li {
+  font-size: 1.2rem;
+  color: #222;
+  line-height: 1.8;
+  margin-bottom: 0.4rem;
+}
+
+.cart-action-buttons {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 3.6rem;
+}
+
+.cart-action-btn {
+  flex: 1;
+  max-width: 280px;
+  min-height: 54px;
+  background-color: #bce5f8;
+  border-radius: 9999px;
+  padding: 1rem 1.6rem;
+  text-align: center;
+  color: #111;
+  font-size: 1.35rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.4;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.cart-action-btn small {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.cart-action-btn:hover {
+  background-color: #a4daf5;
+  transform: translateY(-2px);
+}
+
+.cart-contact-btn-wrap {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cart-contact-btn {
+  display: inline-block;
+  padding: 0.9rem 4rem;
+  background-color: #9ab4e9;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.cart-contact-btn:hover {
+  background-color: #82a0df;
+  transform: translateY(-2px);
+}
+
+/* ===================================
+   お問い合わせページ
+   =================================== */
+.contact-main {
+  margin-top: 56px;
+  padding: 5rem 2rem 6rem;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 2.8rem;
+}
+
+.contact-header__title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+}
+
+.contact-header__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+.contact-tags {
+  display: flex;
+  gap: 1.6rem;
+  justify-content: center;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+}
+
+.contact-tag-btn {
+  background-color: #ef8181;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.8rem 2.2rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.contact-tag-btn:hover {
+  background-color: #e26e6e;
+  transform: translateY(-2px);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin-bottom: 4.8rem;
+}
+
+.contact-form__group {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form__label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.6rem;
+}
+
+.contact-form__input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 0;
+  padding: 0.8rem 1.2rem;
+  font-size: 1.5rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.contact-form__input:focus {
+  border-color: #2E8B57;
+}
+
+.contact-form__textarea {
+  width: 100%;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 0;
+  padding: 1.2rem;
+  font-size: 1.5rem;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+  min-height: 200px;
+  transition: border-color 0.2s;
+}
+
+.contact-form__textarea:focus {
+  border-color: #2E8B57;
+}
+
+.contact-form__submit-wrap {
+  text-align: center;
+  margin-top: 1.6rem;
+}
+
+.contact-form__submit-btn {
+  background-color: #26164d;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 1rem 4.4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.contact-form__submit-btn:hover {
+  background-color: #3b2470;
+  transform: translateY(-2px);
+}
+
+.contact-back-top {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.contact-back-top__link {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  display: inline-block;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: opacity 0.2s;
+}
+
+.contact-back-top__link:hover {
+  opacity: 0.7;
+}
+
+.contact-back-top__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+/* ===================================
+   認証・共通ベース（ログイン・新規会員登録・地図）
+   =================================== */
+.page-auth {
+  background-color: #f2f8fc;
+}
+
+.page-auth .header {
+  background-color: #fcf8dc;
+  box-shadow: none;
+}
+
+/* 共通ボタン */
+.auth-btn {
+  display: inline-block;
+  border: none;
+  border-radius: 9999px;
+  font-family: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition: opacity 0.2s, transform 0.2s, background-color 0.2s;
+}
+
+.auth-btn--black {
+  background-color: #111;
+  color: #fff;
+  padding: 0.9rem 3.6rem;
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.auth-btn--black:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+
+.auth-btn--back {
+  background-color: #92aee8;
+  color: #fff;
+  padding: 0.8rem 3.6rem;
+  font-size: 1.4rem;
+}
+
+.auth-btn--back:hover {
+  background-color: #7b9ce0;
+  transform: translateY(-2px);
+}
+
+.auth-btn--top {
+  background-color: #8da4dd;
+  color: #fff;
+  padding: 0.8rem 3.6rem;
+  font-size: 1.4rem;
+}
+
+.auth-btn--top:hover {
+  background-color: #7892d3;
+  transform: translateY(-2px);
+}
+
+/* ===================================
+   ログインページ
+   =================================== */
+.auth-main {
+  margin-top: 56px;
+  padding: 3rem 2rem 4rem;
+}
+
+.auth-header {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.auth-header__title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+}
+
+.auth-header__line {
+  border: none;
+  border-top: 1px solid #111;
+  margin-top: 1.6rem;
+}
+
+.auth-container {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.auth-form-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 3.6rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.auth-form__input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 0;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.5rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.auth-form__input::placeholder {
+  color: #111;
+  font-weight: 700;
+}
+
+.auth-form__submit-wrap {
+  margin-top: 1rem;
+}
+
+.auth-forgot {
+  margin-top: 1rem;
+}
+
+.auth-forgot__link {
+  font-size: 1.35rem;
+  color: #111;
+  text-decoration: underline;
+  transition: opacity 0.2s;
+}
+
+.auth-divider {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 1.6rem 0;
+}
+
+.auth-create-wrap {
+  margin-bottom: 2rem;
+}
+
+.auth-back-wrap {
+  margin-top: 1rem;
+}
+
+/* ログインページ下部バナー */
+.auth-bottom-banner {
+  background-color: #87D9FF;
+  padding: 6rem 2rem 4rem;
+  text-align: center;
+}
+
+.auth-bottom-banner__inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.auth-bottom-banner__title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 4rem;
+  letter-spacing: 0.05em;
+}
+
+.auth-bottom-banner__illustration {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ===================================
+   新規会員登録ページ
+   =================================== */
+.new-user-main {
+  margin-top: 56px;
+  padding: 3rem 2rem 5rem;
+}
+
+.new-user-container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.new-user-header {
+  margin-bottom: 2rem;
+}
+
+.new-user-header__title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 2.4rem;
+  letter-spacing: 0.05em;
+}
+
+.new-user-header__desc {
+  font-size: 1.4rem;
+  color: #7a2222;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.new-user-detail-link-wrap {
+  text-align: right;
+  margin-bottom: 1rem;
+}
+
+.new-user-detail-link {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  text-decoration: none;
+}
+
+.new-user-detail-link span {
+  color: #0077cc;
+}
+
+.new-user-divider {
+  border: none;
+  border-top: 1px solid #111;
+  margin-bottom: 3.6rem;
+}
+
+.new-user-form {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.new-user-form__input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 0;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.5rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.new-user-form__input::placeholder {
+  color: #111;
+  font-weight: 700;
+}
+
+.new-user-carrier-notice {
+  border: 1px solid #777;
+  padding: 2.4rem 2rem;
+  margin: 1.6rem 0;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.new-user-carrier-notice__title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.4rem;
+}
+
+.new-user-carrier-notice__examples {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1rem;
+}
+
+.new-user-carrier-notice__text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.8;
+}
+
+.new-user-form__submit-wrap {
+  text-align: center;
+  margin-top: 0.8rem;
+}
+
+.new-user-terms-notice {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.new-user-back-wrap {
+  text-align: center;
+  margin-top: 1.6rem;
+}
+
+/* ===================================
+   地図ページ
+   =================================== */
+.map-main {
+  margin-top: 56px;
+  padding: 3rem 2rem 5rem;
+}
+
+.map-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.map-header {
+  margin-bottom: 1.6rem;
+}
+
+.map-header__title {
+  font-size: 3.4rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+}
+
+.map-divider {
+  border: none;
+  border-top: 1px solid #222;
+  margin: 1.6rem 0 2.4rem;
+}
+
+.map-shop-info {
+  margin-bottom: 2.4rem;
+}
+
+.map-shop-info__ruby {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.2rem;
+}
+
+.map-shop-info__name {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1.6rem;
+  letter-spacing: 0.03em;
+}
+
+.map-shop-info__details {
+  margin-bottom: 2.4rem;
+}
+
+.map-shop-info__item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.8rem;
+}
+
+.map-shop-info__item a {
+  color: #111;
+  text-decoration: none;
+}
+
+.map-shop-info__icon {
+  font-size: 1.8rem;
+}
+
+.map-graphic-wrap {
+  width: 100%;
+  border: 1px solid #ccc;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.map-graphic-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.map-access-url-section {
+  padding: 0.8rem 0;
+}
+
+.map-access-url-section__label {
+  font-size: 1.35rem;
+  color: #333;
+  margin-bottom: 0.6rem;
+}
+
+.map-access-url-section__link {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #6d98e8;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.map-feedback-section {
+  padding: 0.8rem 0;
+}
+
+.map-feedback-section__link {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  text-decoration: none;
+}
+
+.map-feedback-section__icon {
+  font-size: 2rem;
+}
+
+.map-stations-section {
+  padding: 1.2rem 0;
+}
+
+.map-stations-section__title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 2.4rem;
+  letter-spacing: 0.03em;
+}
+
+.map-stations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.map-station-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.map-station-card__main-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.map-station-card__icon {
+  width: 36px;
+  height: auto;
+  margin-bottom: 0.4rem;
+}
+
+.map-station-card__name-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.map-station-card__ruby {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.1rem;
+}
+
+.map-station-card__name {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.2;
+}
+
+.map-station-card__route-link {
+  display: inline-block;
+  margin-left: 4.8rem;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #8da4dd;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.map-station-card__route-link:hover {
+  opacity: 0.75;
+  transform: translateX(4px);
+}
+
+.map-top-wrap {
+  text-align: center;
+  margin: 3rem 0 2rem;
+}
+
+/* ===================================
+   カートページ
+   =================================== */
+.cart-main {
+  margin-top: 56px;
+  padding: 4rem 2rem 6rem;
+}
+
+.cart-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.cart-header-bar {
+  background-color: #bce5f8;
+  padding: 1.2rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.cart-header-bar__title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-header-bar__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+.cart-notice-list {
+  list-style: disc;
+  padding-left: 2rem;
+  margin-bottom: 3rem;
+}
+
+.cart-notice-list li {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #111;
+  line-height: 1.8;
+}
+
+.cart-item {
+  margin: 0 auto 3rem;
+}
+
+.cart-item__image-box {
+  background-color: #fff;
+  border: 1px solid #eee;
+  max-width: 380px;
+  height: 220px;
+  margin: 0 auto 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.6rem;
+}
+
+.cart-item__image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.cart-item__info {
+  max-width: 380px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.cart-item__category {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.2rem;
+}
+
+.cart-item__name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-price-box {
+  background-color: #fff;
+  border: 1px solid #eee;
+  max-width: 480px;
+  margin: 0 auto 3.6rem;
+  padding: 2rem 2.4rem;
+}
+
+.cart-price-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
+}
+
+.cart-price-row--shipping {
+  justify-content: space-between;
+}
+
+.cart-price-row__label {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.1em;
+}
+
+.cart-price-row__amount {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-price-row__amount small {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-left: 0.2rem;
+}
+
+.cart-price-row__amount--red {
+  color: #e53935;
+}
+
+.cart-price-divider {
+  height: 4px;
+  background-color: #111;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.cart-caution-box {
+  background-color: #fff;
+  border: 1px solid #eee;
+  padding: 2.4rem 2rem;
+  margin-bottom: 4rem;
+}
+
+.cart-caution-box__title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1.2rem;
+}
+
+.cart-caution-box__list {
+  list-style: disc;
+  padding-left: 2rem;
+}
+
+.cart-caution-box__list li {
+  font-size: 1.2rem;
+  color: #222;
+  line-height: 1.8;
+  margin-bottom: 0.4rem;
+}
+
+.cart-action-buttons {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 3.6rem;
+}
+
+.cart-action-btn {
+  flex: 1;
+  max-width: 280px;
+  min-height: 54px;
+  background-color: #bce5f8;
+  border-radius: 9999px;
+  padding: 1rem 1.6rem;
+  text-align: center;
+  color: #111;
+  font-size: 1.35rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.4;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.cart-action-btn small {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.cart-action-btn:hover {
+  background-color: #a4daf5;
+  transform: translateY(-2px);
+}
+
+.cart-contact-btn-wrap {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cart-contact-btn {
+  display: inline-block;
+  padding: 0.9rem 4rem;
+  background-color: #9ab4e9;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.cart-contact-btn:hover {
+  background-color: #82a0df;
+  transform: translateY(-2px);
+}
+
+/* ===================================
+   お問い合わせページ
+   =================================== */
+.contact-main {
+  margin-top: 56px;
+  padding: 5rem 2rem 6rem;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 2.8rem;
+}
+
+.contact-header__title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.05em;
+}
+
+.contact-header__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+.contact-tags {
+  display: flex;
+  gap: 1.6rem;
+  justify-content: center;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+}
+
+.contact-tag-btn {
+  background-color: #ef8181;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.8rem 2.2rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.contact-tag-btn:hover {
+  background-color: #e26e6e;
+  transform: translateY(-2px);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin-bottom: 4.8rem;
+}
+
+.contact-form__group {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form__label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.6rem;
+}
+
+.contact-form__input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 0;
+  padding: 0.8rem 1.2rem;
+  font-size: 1.5rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.contact-form__input:focus {
+  border-color: #2E8B57;
+}
+
+.contact-form__textarea {
+  width: 100%;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 0;
+  padding: 1.2rem;
+  font-size: 1.5rem;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+  min-height: 200px;
+  transition: border-color 0.2s;
+}
+
+.contact-form__textarea:focus {
+  border-color: #2E8B57;
+}
+
+.contact-form__submit-wrap {
+  text-align: center;
+  margin-top: 1.6rem;
+}
+
+.contact-form__submit-btn {
+  background-color: #26164d;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 1rem 4.4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.contact-form__submit-btn:hover {
+  background-color: #3b2470;
+  transform: translateY(-2px);
+}
+
+.contact-back-top {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.contact-back-top__link {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  display: inline-block;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: opacity 0.2s;
+}
+
+.contact-back-top__link:hover {
+  opacity: 0.7;
+}
+
+.contact-back-top__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+/* ===================================
+   オンラインショップページ
+   =================================== */
+.page-onlineshop {
+  background-color: #87D9FF;
+}
+
+.page-onlineshop .header {
+  background-color: #fcf8dc;
+  box-shadow: none;
+}
+
+.shop-main {
+  margin-top: 56px;
+}
+
+.shop-hero {
+  width: 100%;
+  overflow: hidden;
+  background-color: #e8d070;
+}
+
+.shop-hero__img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.shop-about {
+  position: relative;
+  padding: 5rem 2rem 4rem;
+  text-align: center;
+}
+
+.shop-about__inner {
+  max-width: 680px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.shop-about__flower-badge {
+  position: absolute;
+  top: -20px;
+  right: -10px;
+  width: 140px;
+  height: auto;
+  z-index: 10;
+}
+
+.shop-about__flower-badge img {
+  width: 100%;
+  height: auto;
+  border-radius: 9999px;
+}
+
+.shop-about__sub {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1.6rem;
+}
+
+.shop-about__title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.35;
+  margin-bottom: 2.8rem;
+  letter-spacing: 0.04em;
+}
+
+.shop-about__desc {
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.9;
+  margin-bottom: 3.6rem;
+}
+
+.shop-about__btn-wrap {
+  margin-bottom: 3rem;
+}
+
+.shop-about__shop-btn {
+  display: inline-block;
+  background-color: #145924;
+  color: #fff;
+  padding: 0.9rem 4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.shop-about__shop-btn:hover {
+  background-color: #0d3e18;
+  transform: translateY(-2px);
+}
+
+.shop-about__auth-buttons {
+  display: flex;
+  gap: 2.4rem;
+  justify-content: center;
+}
+
+.shop-auth-btn {
+  flex: 1;
+  max-width: 200px;
+  padding: 1.2rem 2rem;
+  border-radius: 9999px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.shop-auth-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.shop-auth-btn--register {
+  background-color: #fff8cb;
+}
+
+.shop-auth-btn--login {
+  background-color: #ffede8;
+}
+
+/* お知らせバー */
+.shop-news-tabs {
+  background-color: #f6c8a8;
+  padding: 1.4rem 2rem;
+  margin-top: 3rem;
+}
+
+.shop-news-tabs__inner {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.shop-news-tab {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+}
+
+.shop-news-content {
+  background-color: #87D9FF;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.shop-news-content__inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.shop-news-content__text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.8;
+}
+
+/* カテゴリー一覧 */
+.shop-category {
+  padding: 4rem 2rem 5rem;
+}
+
+.shop-category__inner {
+  max-width: 680px;
+  margin: 0 auto;
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+.shop-category__title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1.6rem;
+  letter-spacing: 0.05em;
+}
+
+.shop-category__divider {
+  border: none;
+  border-top: 1px solid #111;
+  margin-bottom: 3.6rem;
+}
+
+.shop-category__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.4rem;
+  margin-bottom: 2.4rem;
+}
+
+.shop-category-card {
+  border: 1px solid #111;
+  padding: 2.4rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+  text-decoration: none;
+  background-color: rgba(255, 255, 255, 0.15);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.shop-category-card:hover {
+  transform: translateY(-2px);
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.shop-category-card__img-wrap {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.shop-category-card__img-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.shop-category-card__name {
+  font-size: 3.4rem;
+  font-weight: 700;
+  color: #111;
+  white-space: nowrap;
+  letter-spacing: 0.05em;
+}
+
+.shop-category__top-wrap {
+  max-width: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5rem;
+}
+
+.shop-category-card--top {
+  width: 100%;
+}
+
+.shop-category-card__img-wrap--top {
+  width: 95px;
+  height: 95px;
+}
+
+.shop-category__contact-wrap {
+  text-align: center;
+}
+
+.shop-category__tomato-badge {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 110px;
+  height: 110px;
+  border-radius: 9999px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.shop-category__tomato-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===================================
+   サンクスページ（ご注文完了）
+   =================================== */
+.thanks-main {
+  margin-top: 56px;
+  padding: 6rem 2rem 6rem;
+  text-align: center;
+}
+
+.thanks-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.thanks-title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #105924;
+  line-height: 1.4;
+  margin-bottom: 4rem;
+  letter-spacing: 0.05em;
+}
+
+.thanks-msg {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 3.6rem;
+}
+
+.thanks-notice {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 2rem;
+}
+
+.thanks-email {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #94713c;
+  margin-bottom: 4.8rem;
+  letter-spacing: 0.02em;
+}
+
+.thanks-btn {
+  display: inline-block;
+  background-color: #1a4cb0;
+  color: #fff;
+  padding: 1.2rem 4.4rem;
+  border-radius: 9999px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.thanks-btn:hover {
+  background-color: #133c8c;
+  transform: translateY(-2px);
+}
+
+.thanks-back-top {
+  margin-top: 6rem;
+  text-align: center;
+}
+
+.thanks-back-top__link {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.thanks-back-top__link:hover {
+  opacity: 0.7;
+}
+
+.thanks-back-top__sub {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.2rem;
+}
+
+/* ===================================
+   駅ルートページ
+   =================================== */
+.route-main {
+  margin-top: 56px;
+  padding: 3rem 2rem 5rem;
+}
+
+.route-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.route-title-section {
+  margin-bottom: 1.6rem;
+}
+
+.route-title-section__ruby-row {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 0.4rem;
+}
+
+.route-title-section__ruby {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.03em;
+}
+
+.route-title-section__title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.route-title-section__station-name {
+  color: #1a5fb4;
+}
+
+.route-map-wrap {
+  width: 100%;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.route-map-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.route-points {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  padding: 0.8rem 0;
+}
+
+.route-point-item {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.route-point-badge {
+  font-size: 2.8rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.route-point-badge--start {
+  color: #1a5fb4;
+}
+
+.route-point-badge--goal {
+  color: #e53935;
+}
+
+.route-point-item__ruby {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.2rem;
+}
+
+.route-point-item__name {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.route-info-box {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.6rem 0;
+}
+
+.route-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.route-info-row__label {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.1em;
+}
+
+.route-info-row__value {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.route-back-wrap {
+  text-align: center;
+  margin: 3rem 0 2rem;
+}
+
+/* ===================================
+   スタートページ・オーバーレイ
+   =================================== */
+.start-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #87D9FF;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  overflow: hidden;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.start-overlay.is-hidden,
+.skip-start .start-overlay {
+  display: none !important;
+}
+
+.page-start {
+  background-color: #87D9FF;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+  padding: 2rem;
+}
+
+/* 背景にふわふわ流れる雲 */
+.start-clouds {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.start-cloud {
+  position: absolute;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* 雲1: 左上〜中央へ ふわふわ大雲 */
+.start-cloud--1 {
+  width: 230px;
+  height: 115px;
+  top: 7%;
+  background-image: url('../images/cloud1.svg');
+  animation: cloudDrift1 42s linear infinite -10s;
+  opacity: 0.95;
+}
+
+/* 雲2: 右上〜中央へ 横長パノラマ雲 */
+.start-cloud--2 {
+  width: 300px;
+  height: 125px;
+  top: 20%;
+  background-image: url('../images/cloud2.svg');
+  animation: cloudDrift2 55s linear infinite -32s;
+  opacity: 0.92;
+}
+
+/* 雲3: 左下 小さなかわいい雲 */
+.start-cloud--3 {
+  width: 145px;
+  height: 80px;
+  top: 74%;
+  background-image: url('../images/cloud3.svg');
+  animation: cloudDrift3 36s linear infinite -8s;
+  opacity: 0.88;
+}
+
+/* 雲4: 右下〜中央 ふんわり中雲 */
+.start-cloud--4 {
+  width: 210px;
+  height: 105px;
+  top: 56%;
+  background-image: url('../images/cloud1.svg');
+  animation: cloudDrift1 48s linear infinite -24s;
+  opacity: 0.85;
+}
+
+/* 雲5: 上部遠景 ゆったり流れる奥の雲 */
+.start-cloud--5 {
+  width: 175px;
+  height: 88px;
+  top: 38%;
+  background-image: url('../images/cloud2.svg');
+  animation: cloudDrift2 62s linear infinite -45s;
+  opacity: 0.72;
+}
+
+/* それぞれ自然に上下に揺れながら右へ流れるアニメーション */
+@keyframes cloudDrift1 {
+  0% {
+    transform: translate3d(-350px, 0, 0);
+  }
+  25% {
+    transform: translate3d(calc(25vw - 120px), -10px, 0);
+  }
+  50% {
+    transform: translate3d(calc(50vw - 30px), 8px, 0);
+  }
+  75% {
+    transform: translate3d(calc(75vw + 60px), -6px, 0);
+  }
+  100% {
+    transform: translate3d(calc(100vw + 350px), 0, 0);
+  }
+}
+
+@keyframes cloudDrift2 {
+  0% {
+    transform: translate3d(-400px, 0, 0);
+  }
+  30% {
+    transform: translate3d(calc(30vw - 140px), 9px, 0);
+  }
+  60% {
+    transform: translate3d(calc(60vw - 40px), -11px, 0);
+  }
+  85% {
+    transform: translate3d(calc(85vw + 60px), 7px, 0);
+  }
+  100% {
+    transform: translate3d(calc(100vw + 400px), 0, 0);
+  }
+}
+
+@keyframes cloudDrift3 {
+  0% {
+    transform: translate3d(-250px, 0, 0);
+  }
+  35% {
+    transform: translate3d(calc(35vw - 80px), -8px, 0);
+  }
+  70% {
+    transform: translate3d(calc(70vw - 10px), 6px, 0);
+  }
+  100% {
+    transform: translate3d(calc(100vw + 250px), 0, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .start-cloud--1 { width: 140px; height: 70px; }
+  .start-cloud--2 { width: 180px; height: 75px; }
+  .start-cloud--3 { width: 95px; height: 52px; }
+  .start-cloud--4 { width: 130px; height: 65px; }
+  .start-cloud--5 { width: 110px; height: 55px; }
+}
+
+/* メインコンテナ */
+.start-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 600px;
+  width: 100%;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.start-container.is-fadeout {
+  opacity: 0;
+  transform: scale(0.96) translateY(-10px);
+}
+
+/* イラスト浮遊アニメーション */
+.start-illustration-wrap {
+  width: 100%;
+  max-width: 520px;
+  margin-bottom: 3.2rem;
+  animation: floatStart 4s ease-in-out infinite;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.start-illustration-wrap.is-jump {
+  transform: translateY(-24px) scale(1.04);
+}
+
+.start-illustration-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@keyframes floatStart {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+/* STARTボタン */
+.start-btn-wrap {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.start-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #2E8B57;
+  color: #fff;
+  padding: 1.6rem 5.4rem;
+  border-radius: 9999px;
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(27, 94, 32, 0.35), 0 2px 6px rgba(0, 0, 0, 0.1);
+  border: 3px solid #fff;
+  animation: pulseStartBtn 2.4s ease-in-out infinite;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s, background-color 0.2s;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background-color: #246e45;
+  transform: translateY(-4px) scale(1.06);
+  box-shadow: 0 12px 28px rgba(27, 94, 32, 0.45), 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.start-btn.is-clicked {
+  transform: scale(0.92);
+  background-color: #1b5334;
+}
+
+.start-btn__text {
+  font-family: 'Noto Sans JP', sans-serif;
+  line-height: 1;
+}
+
+.start-btn__icon {
+  font-size: 2.2rem;
+  display: inline-block;
+  animation: sproutWiggle 2.4s ease-in-out infinite;
+}
+
+@keyframes pulseStartBtn {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 8px 24px rgba(27, 94, 32, 0.35);
+  }
+  50% {
+    transform: scale(1.035);
+    box-shadow: 0 12px 30px rgba(27, 94, 32, 0.5);
+  }
+}
+
+@keyframes sproutWiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+.start-btn__hint {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #174a2e;
+  letter-spacing: 0.05em;
+  opacity: 0.9;
+}
+
+/* ===================================
+   レスポンシブ
+   =================================== */
+
+/* タブレット以下 */
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+  }
+
+  .header__hamburger {
+    display: flex;
+  }
+
+  .hero__image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .about__title {
+    font-size: 2.4rem;
+  }
+
+  .about__text p {
+    font-size: 1.4rem;
+  }
+
+  .links__btn {
+    font-size: 1.8rem;
+    padding: 1.6rem 1.6rem;
+  }
+
+  .sns-hero__title {
+    font-size: 2rem;
+    white-space: normal;
+  }
+
+  .sns-hero__icon {
+    width: 120px;
+  }
+
+  .sns-qr__box {
+    gap: 1.6rem;
+    padding: 2.4rem 1.6rem;
+  }
+
+  .sns-qr__card {
+    width: 160px;
+  }
+
+  .product-grid__inner {
+    gap: 3rem 2rem;
+  }
+
+  .product-card__name {
+    font-size: 1.8rem;
+  }
+}
+
+/* スマートフォン */
+@media (max-width: 480px) {
+  html {
+    font-size: 56.25%;
+    /* 1rem = 9px */
+  }
+
+  .header__inner {
+    padding: 1rem 1.6rem;
+  }
+
+  .about__inner {
+    padding: 3rem 1.6rem 4rem;
+  }
+
+  .about__title {
+    font-size: 2.6rem;
+  }
+
+  .about__text p {
+    font-size: 1.5rem;
+  }
+
+  .links {
+    padding: 3rem 1.6rem;
+  }
+
+  .links__btn {
+    font-size: 2rem;
+    padding: 1.8rem 1.2rem;
+  }
+
+  .product-grid__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.4rem 1.2rem;
+  }
+
+  .product-card__image img {
+    width: 90%;
+  }
+
+  .product-card__name {
+    font-size: 1.6rem;
+    white-space: nowrap;
+  }
+
+  .product-card__category {
+    font-size: 1.2rem;
+  }
+
+  .product-card__price {
+    font-size: 1.3rem;
+  }
+
+  .product-card__price span {
+    font-size: 1.8rem;
+  }
+
+  .cart-action-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+  }
+
+  .cart-action-btn {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .contact-tags {
+    gap: 0.8rem;
+  }
+
+  .contact-tag-btn {
+    padding: 0.7rem 1.6rem;
+    font-size: 1.2rem;
+  }
+
+  .map-shop-info__name {
+    font-size: 2.2rem;
+  }
+
+  .map-shop-info__item {
+    font-size: 1.4rem;
+  }
+
+  .map-station-card__name {
+    font-size: 2rem;
+  }
+
+  .map-station-card__route-link {
+    margin-left: 4.8rem;
+    font-size: 1.8rem;
+  }
+
+  .auth-bottom-banner__title {
+    font-size: 1.8rem;
+  }
+
+  .shop-category-card__name {
+    font-size: 2.2rem;
+  }
+
+  .shop-category-card__img-wrap {
+    width: 60px;
+    height: 60px;
+  }
+
+  .shop-category-card {
+    padding: 1.6rem 1.2rem;
+    gap: 1rem;
+  }
+
+  .shop-category__tomato-badge {
+    width: 75px;
+    height: 75px;
+    bottom: -5px;
+  }
+
+  .shop-category__top-wrap {
+    gap: 3.6rem;
+  }
+
+  .route-title-section__title {
+    font-size: 2rem;
+  }
+
+  .route-point-item__name {
+    font-size: 1.8rem;
+  }
+
+  .route-info-row__label {
+    font-size: 1.8rem;
+  }
+
+  .route-info-row__value {
+    font-size: 2.2rem;
+  }
+
+  .thanks-title {
+    font-size: 2.4rem;
+  }
+
+  .thanks-email {
+    font-size: 2rem;
+  }
+
+  .start-btn {
+    padding: 1.4rem 4.2rem;
+    font-size: 2rem;
+  }
+
+  .start-illustration-wrap {
+    max-width: 92%;
+    margin-bottom: 2.4rem;
+  }
+
+  .pc-only {
+    display: none;
+  }
+
+  .sp-only {
+    display: inline;
+  }
+}
